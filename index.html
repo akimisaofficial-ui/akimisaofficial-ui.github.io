@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akimisa — разработчик Aoi Studio</title>
+  <meta name="description" content="Приложения, сервисы и игры Akimisa. Aoi Music, AoiVPN и Raccoon Run." data-en="Apps, services and games by Akimisa. Aoi Music, AoiVPN and Raccoon Run.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akimisa · Aoi Studio">
+  <meta property="og:description" content="Приложения, сервисы и игры. Aoi Music, AoiVPN и Raccoon Run." data-en="Apps, services and games by Akimisa. Aoi Music, AoiVPN and Raccoon Run.">
+  <meta property="og:url" content="https://akimisaofficial-ui.github.io/">
+  <meta property="og:image" content="https://akimisaofficial-ui.github.io/assets/aoi-music-lyrics-theme-gold.jpg">
+  <meta property="og:image:alt" content="Плеер Aoi Music с золотой подсветкой строки" data-en="Aoi Music player with a line highlighted in gold">
+  <meta property="og:locale" content="ru_RU" data-en="en_US">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span lang="ru">К содержанию</span><span lang="en">Skip to content</span></a>
+  <header>
+    <a class="brand" href="#top"><img src="assets/mark.svg" width="38" height="33" alt="">Aoi Studio</a>
+    <nav>
+      <a href="#projects"><span lang="ru">Проекты</span><span lang="en">Projects</span></a>
+      <a href="#stack"><span lang="ru">Стек</span><span lang="en">Stack</span></a>
+      <a href="#contact"><span lang="ru">Контакты</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="language" hidden>
+      <button type="button" value="ru" aria-label="Русский" data-en="Russian" aria-pressed="true">RU</button>
+      <button type="button" value="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Akimisa<span aria-hidden="true">.</span></h1>
+        <p lang="ru">Разрабатываю приложения для Android и Windows, серверные сервисы и игры.</p>
+        <p lang="en">I build Android and Windows apps, backend services and games.</p>
+        <div class="actions">
+          <a class="primary" href="#projects">
+            <span lang="ru">К проектам</span><span lang="en">View projects</span>
+            <svg class="down" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
+          </a>
+          <a href="https://github.com/akimisaofficial-ui">GitHub
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+        </div>
+      </div>
+      <figure id="screens">
+        <div class="stage">
+          <a href="assets/aoi-music-lyrics-theme-gold.jpg">
+            <img src="assets/aoi-music-lyrics-theme-gold.jpg" width="720" height="1583"
+              alt="Плеер Aoi Music с золотой подсветкой строки" data-en="Aoi Music player with a line highlighted in gold">
+          </a>
+          <a href="assets/aoi-music-lyrics-word-by-word.jpg">
+            <img src="assets/aoi-music-lyrics-word-by-word.jpg" width="720" height="1585"
+              alt="Заливка текущего слова в плеере Aoi Music" data-en="Highlight moving through a word in Aoi Music">
+          </a>
+          <a href="assets/aoi-music-equalizer.jpg">
+            <img src="assets/aoi-music-equalizer.jpg" width="720" height="1583"
+              alt="Эквалайзер Aoi Music с выбранным пресетом для баса" data-en="Aoi Music equalizer with the bass preset selected">
+          </a>
+        </div>
+        <figcaption>
+          <div aria-live="polite" aria-atomic="true">
+            <strong>Aoi Music</strong>
+            <span><span lang="ru">Золотая тема</span><span lang="en">Gold theme</span></span>
+            <span hidden><span lang="ru">Текст по словам</span><span lang="en">Word-by-word lyrics</span></span>
+            <span hidden><span lang="ru">Эквалайзер</span><span lang="en">Equalizer</span></span>
+          </div>
+          <div class="controls" hidden>
+            <button type="button" aria-label="Предыдущий кадр" data-en="Previous screenshot">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m8 8-8-8 8-8"/></svg>
+            </button>
+            <button type="button" aria-label="Следующий кадр" data-en="Next screenshot">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title"><span lang="ru">Проекты</span><span lang="en">Projects</span></h2>
+      <nav class="categories" aria-label="Категории проектов" data-en="Project categories">
+        <a href="#apps"><span lang="ru">Приложения и сервисы</span><span lang="en">Apps and services</span></a>
+        <a href="#commissioned"><span lang="ru">Работы на заказ</span><span lang="en">Client work</span></a>
+        <a href="#games"><span lang="ru">Игры</span><span lang="en">Games</span></a>
+        <a href="#mods"><span lang="ru">Переводы и моды</span><span lang="en">Translations and mods</span></a>
+        <a href="#utilities"><span lang="ru">Модули и утилиты</span><span lang="en">Modules and utilities</span></a>
+        <a href="#networks"><span lang="ru">Сети и серверы</span><span lang="en">Networking and servers</span></a>
+        <a href="#video"><span lang="ru">Видео</span><span lang="en">Video</span></a>
+      </nav>
+
+      <section id="apps" aria-labelledby="apps-title">
+        <h3 id="apps-title"><span lang="ru">Приложения и сервисы</span><span lang="en">Apps and services</span></h3>
+        <div class="entries">
+          <article class="feature music">
+            <div>
+              <h4>Aoi Music</h4>
+              <p class="tech" lang="ru">В работе с марта 2026 года</p>
+              <p class="tech" lang="en">In development since March 2026</p>
+              <p lang="ru">В плеере слова песни подсвечиваются по мере исполнения. Видно, какая часть слова уже прозвучала, а соседние строки остаются на экране.</p>
+              <p lang="en">The music player highlights each word as it’s sung. Listeners can see how much of a word has been sung while the surrounding lines stay on screen.</p>
+              <p lang="ru">В плеере можно сменить тему, настроить эквалайзер, слушать музыку вместе и поставить таймер сна.</p>
+              <p lang="en">Listeners can change themes, adjust the equalizer, listen together and set a sleep timer.</p>
+              <p class="tech" lang="ru">Android — Kotlin, Jetpack Compose, Media3. Windows — Compose Desktop. Общий код на Kotlin Multiplatform. Бэкенд на NestJS и PostgreSQL, отдельный сервис на Python и FastAPI. Админка на Vue 3 и Capacitor.</p>
+              <p class="tech" lang="en">Android uses Kotlin, Jetpack Compose and Media3. Windows uses Compose Desktop. The clients share code via Kotlin Multiplatform. The backend uses NestJS and PostgreSQL, with a separate Python service built with FastAPI. The admin app uses Vue 3 and Capacitor.</p>
+            </div>
+            <figure>
+              <div class="frames">
+                <a href="assets/aoi-music-lyrics-word-by-word.jpg">
+                  <img src="assets/aoi-music-lyrics-word-by-word.jpg" width="720" height="1585" loading="lazy"
+                    alt="Заливка слова в плеере" data-en="Word highlighting in the player">
+                </a>
+                <a href="assets/aoi-music-equalizer.jpg">
+                  <img src="assets/aoi-music-equalizer.jpg" width="720" height="1583" loading="lazy"
+                    alt="Настройки эквалайзера" data-en="Equalizer settings">
+                </a>
+              </div>
+              <figcaption><span lang="ru">Текст песни и эквалайзер</span><span lang="en">Lyrics and equalizer</span></figcaption>
+            </figure>
+          </article>
+          <article class="feature vpn">
+            <div>
+              <h4>AoiVPN</h4>
+              <p lang="ru">AoiVPN — сетевой клиент на Flutter и Dart, форк FlClashX. Я переработал интерфейс и интегрировал клиент с панелью управления.</p>
+              <p lang="en">AoiVPN is a Flutter and Dart network client forked from FlClashX. I redesigned the interface and integrated the client with the control panel.</p>
+              <p class="tech" lang="ru">Панель — форк mikan, сетевое ядро — форк Citrus/mihomo. Оба написаны на Go.</p>
+              <p class="tech" lang="en">The panel is a fork of mikan and the network core is a fork of Citrus/mihomo. Both are written in Go.</p>
+            </div>
+            <figure>
+              <div class="frames">
+                <a href="assets/aoivpn-mark.jpg">
+                  <img src="assets/aoivpn-mark.jpg" width="720" height="900" loading="lazy"
+                    alt="Колибри на фоне щита в кадре из промо-ролика AoiVPN" data-en="Hummingbird against a shield in a frame from the AoiVPN promo video">
+                </a>
+              </div>
+              <figcaption><span lang="ru">Кадр из промо-ролика AoiVPN</span><span lang="en">Frame from the AoiVPN promo video</span></figcaption>
+            </figure>
+          </article>
+          <article>
+            <h4>AoiCLI</h4>
+            <p lang="ru">Терминал для ИИ-агентов на Android со вкладками и библиотекой сессий. Когда приложение свёрнуто, Android не закрывает службу терминала. Kotlin.</p>
+            <p lang="en">An Android terminal for AI agents with tabs and a session library. Android keeps the terminal service running when the app is in the background. Kotlin.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Чат с ИИ-персонажем</span><span lang="en">AI character chat</span></h4>
+            <p lang="ru">Личный проект для Android на базе собственного сервера SillyTavern. Переписка сразу открывается из копии на телефоне, а если свернуть приложение, ответ допишется в фоне и придёт в уведомлении. Java, JavaScript.</p>
+            <p lang="en">A personal Android app backed by my own SillyTavern server. Chats open instantly from a local copy, and if you leave the app, the reply finishes in the background and arrives as a notification. Java, JavaScript.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="commissioned" aria-labelledby="commissioned-title">
+        <h3 id="commissioned-title"><span lang="ru">Работы на заказ</span><span lang="en">Client work</span></h3>
+        <div class="entries">
+          <article>
+            <h4><span lang="ru">Программа лояльности для магазина</span><span lang="en">Store loyalty program</span></h4>
+            <p lang="ru">Гости получают карту с QR-кодом, копят баллы и повышают уровень. У владельца есть кабинет на Vue 3, у сотрудников — Android-приложение на Kotlin. NestJS, PostgreSQL, первый прототип на Flutter.</p>
+            <p lang="en">Guests get a QR membership card, earn points and move up through tiers. The owner uses a Vue 3 dashboard and staff use a Kotlin app for Android. NestJS, PostgreSQL and a first prototype in Flutter.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Программа лояльности для кафе</span><span lang="en">Café loyalty program</span></h4>
+            <p lang="ru">Отдельный продукт на основе программы для магазина. У кафе свои правила, дизайн и сервер.</p>
+            <p lang="en">A separate product built on the store program’s foundation. The café has its own rules, design and server.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="games" aria-labelledby="games-title">
+        <h3 id="games-title"><span lang="ru">Игры</span><span lang="en">Games</span></h3>
+        <div class="entries">
+          <article class="feature raccoon">
+            <div>
+              <h4>Raccoon Run</h4>
+              <p lang="ru">Трёхмерная стелс-игра для телефона, планшета и ПК. Чтобы остаться незамеченным, еноту нужно держаться вне поля зрения охранников и камер наблюдения. На заметность также влияют звук шагов и темнота.</p>
+              <p lang="en">A 3D stealth game for phones, tablets and PCs. To stay hidden, the raccoon has to keep out of sight of guards and surveillance cameras. Footstep noise and darkness also affect detection.</p>
+              <p class="tech">Godot 4.8, GDScript</p>
+            </div>
+            <figure>
+              <div class="frames">
+                <a href="assets/raccoon-run-hero.jpg">
+                  <img src="assets/raccoon-run-hero.jpg" width="900" height="900" loading="lazy"
+                    alt="Герой Raccoon Run — енот с рюкзаком" data-en="The hero of Raccoon Run, a raccoon wearing a backpack">
+                </a>
+              </div>
+              <figcaption><span lang="ru">Герой игры</span><span lang="en">Main character</span></figcaption>
+            </figure>
+          </article>
+          <article class="feature catwar">
+            <div>
+              <h4><span lang="ru">Кошачьи войны</span><span lang="en">Cat Wars</span></h4>
+              <p lang="ru">Стратегия со столицей, отрядами, командирами и кампанией. На площади столицы и на знамёнах повторяется один знак — след лапы.</p>
+              <p lang="en">A strategy game with a capital city, squads, commanders and a campaign. The same paw print appears on the banners and in the city square.</p>
+              <p class="tech" lang="ru">Версия 0.29. Клиент на Godot для Android и Windows работает с собственным сервером игры.</p>
+              <p class="tech" lang="en">Version 0.29. The Godot client for Android and Windows connects to the game’s own server.</p>
+            </div>
+            <figure>
+              <div class="frames">
+                <a href="assets/catwar-capital.jpg">
+                  <img src="assets/catwar-capital.jpg" width="1400" height="788" loading="lazy"
+                    alt="Площадь столицы со следом лапы в центре" data-en="Capital city square with a paw print in the center">
+                </a>
+                <a href="assets/catwar-commanders.jpg">
+                  <img src="assets/catwar-commanders.jpg" width="1200" height="480" loading="lazy"
+                    alt="Десять портретов командиров" data-en="Ten commander portraits">
+                </a>
+              </div>
+              <figcaption><span lang="ru">Графика из игры. Столица и командиры</span><span lang="en">Game art. Capital city and commanders</span></figcaption>
+            </figure>
+          </article>
+          <article>
+            <h4>Morsavel</h4>
+            <p lang="ru">Прототип фэнтезийной ролевой игры версии 0.4 на Unreal Engine 5.9. В проект входят подробное описание мира, рас, классов и боевой системы, библиотека расчётов на Rust и доработки стороннего редактора персонажей.</p>
+            <p lang="en">A fantasy RPG prototype at version 0.4, built in Unreal Engine 5.9. The project includes a detailed design document on the world, races, classes and combat system, a Rust library for calculations and modifications to a third-party character editor.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="mods" aria-labelledby="mods-title">
+        <h3 id="mods-title"><span lang="ru">Переводы и моды</span><span lang="en">Translations and mods</span></h3>
+        <div class="entries">
+          <article class="feature translation">
+            <div>
+              <h4><span lang="ru">Русификатор Love and Deepspace</span><span lang="en">Love and Deepspace Russian translation</span></h4>
+              <p lang="ru">Неофициальный фанатский перевод мобильной игры охватывает тексты, надписи на картинках и шрифты.</p>
+              <p lang="en">This unofficial fan translation of the mobile game covers text, lettering in images and fonts.</p>
+              <p lang="ru">Приложение для Android устанавливает перевод без root. Если связь оборвётся, оно докачает недостающие файлы. Игроки могут отправлять правки, следить за их статусом и возвращать оригинал игры.</p>
+              <p lang="en">The Android app installs the translation without root access and resumes interrupted downloads. Players can submit edits, track their status and restore the original game.</p>
+              <p class="tech" lang="ru">Kotlin, Compose, скрипты на Python.</p>
+              <p class="tech" lang="en">Kotlin, Compose and Python scripts.</p>
+              <p class="tech" lang="ru">Не связан с Papergames, права на игру принадлежат её авторам.</p>
+              <p class="tech" lang="en">Unaffiliated with Papergames. The rights to the game belong to its creators.</p>
+            </div>
+            <figure>
+              <div class="frames">
+                <a href="assets/lads-my-edits.jpg">
+                  <img src="assets/lads-my-edits.jpg" width="424" height="933" loading="lazy"
+                    alt="Статус правок игрока на телефоне" data-en="Status of player edits on a phone">
+                </a>
+                <a href="assets/lads-tablet-settings.jpg">
+                  <img src="assets/lads-tablet-settings.jpg" width="1275" height="752" loading="lazy"
+                    alt="Настройки перевода на планшете" data-en="Translation settings on a tablet">
+                </a>
+              </div>
+              <figcaption><span lang="ru">Правки на телефоне и настройки на планшете</span><span lang="en">Edits on a phone and settings on a tablet</span></figcaption>
+            </figure>
+          </article>
+          <article>
+            <h4><span lang="ru">Семейное фото для The Sims 4</span><span lang="en">Family Photo for The Sims 4</span></h4>
+            <p lang="ru">Собирает выбранных симов в точке клика, выстраивает их рядами и задаёт позы. Python.</p>
+            <p lang="en">Gathers selected Sims where you click, lines them up in rows and poses them. Python.</p>
+          </article>
+          <article>
+            <h4>Sims Statue Maker</h4>
+            <p lang="ru">Программа для Windows, которая превращает сима в статую из мрамора, золота, бронзы или камня. C#.</p>
+            <p lang="en">A Windows app that turns a Sim into a marble, gold, bronze or stone statue. C#.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Семейное древо The Sims 4</span><span lang="en">The Sims 4 Family Tree</span></h4>
+            <p lang="ru">Превращает выгрузку семейного древа в сайт с портретами. Python, HTML.</p>
+            <p lang="en">Turns an exported family tree into a website with portraits. Python, HTML.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="utilities" aria-labelledby="utilities-title">
+        <h3 id="utilities-title"><span lang="ru">Модули и утилиты</span><span lang="en">Modules and utilities</span></h3>
+        <div class="entries">
+          <article>
+            <h4>Aoi Discord Mic</h4>
+            <p lang="ru">Модуль LSPosed выводит звук в Bluetooth-наушники, а для разговора использует микрофон телефона. Java.</p>
+            <p lang="en">An LSPosed module that plays audio through Bluetooth headphones and uses the phone’s microphone for voice input. Java.</p>
+          </article>
+          <article>
+            <h4>Aoi Side Key</h4>
+            <p lang="ru">Модуль Magisk/KernelSU для OnePlus. Боковая кнопка включает фонарик и переключает режимы шумоподавления. Java.</p>
+            <p lang="en">A Magisk/KernelSU module for OnePlus phones. The side button turns on the flashlight and switches noise cancellation modes. Java.</p>
+          </article>
+          <article>
+            <h4>Aoi Charge NoLimit</h4>
+            <p lang="ru">Модуль Magisk/KernelSU управляет программным ограничением зарядки в зависимости от температуры и возвращает его при 45&nbsp;°C. Shell.</p>
+            <p lang="en">A Magisk/KernelSU module that manages the software charging limit based on temperature and restores it at 45&nbsp;°C. Shell.</p>
+          </article>
+          <article>
+            <h4>Termux Zone</h4>
+            <p lang="ru">Служба Android меняет часовой пояс телефона на время работы Termux. Shell.</p>
+            <p lang="en">An Android service that changes the phone’s time zone while Termux is running. Shell.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Автоматизация для Roblox</span><span lang="en">Roblox automation</span></h4>
+            <p lang="ru">Небольшая программа на Go.</p>
+            <p lang="en">A small utility written in Go.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="networks" aria-labelledby="networks-title">
+        <h3 id="networks-title"><span lang="ru">Сети и серверы</span><span lang="en">Networking and servers</span></h3>
+        <div class="entries">
+          <article>
+            <h4><span lang="ru">Панель управления</span><span lang="en">Control panel</span></h4>
+            <p lang="ru">Форк mikan на Go. Я доработал панель и интегрировал с ней клиент AoiVPN.</p>
+            <p lang="en">A fork of mikan written in Go. I modified the panel and integrated the AoiVPN client with it.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Сетевое ядро</span><span lang="en">Network core</span></h4>
+            <p lang="ru">Форк Citrus/mihomo на Go с моими доработками.</p>
+            <p lang="en">A fork of Citrus/mihomo in Go with my modifications.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">TLS-библиотека</span><span lang="en">TLS library</span></h4>
+            <p lang="ru">Форк uTLS на Go с моими доработками.</p>
+            <p lang="en">A fork of uTLS in Go with my modifications.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Собственный транспортный протокол</span><span lang="en">Custom transport protocol</span></h4>
+            <p lang="ru">Эксперимент на Go. Сессия сохраняется при разрыве отдельных соединений, используются только стандартные шифры.</p>
+            <p lang="en">An experiment in Go. Sessions survive individual connection failures, and the protocol uses only standard ciphers.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Telegram-бот для подписок</span><span lang="en">Telegram subscription bot</span></h4>
+            <p lang="ru">Проект на Python, сейчас в архиве.</p>
+            <p lang="en">An archived Python project.</p>
+          </article>
+          <article>
+            <h4><span lang="ru">Инфраструктура</span><span lang="en">Infrastructure</span></h4>
+            <p lang="ru">Несколько VPS в разных странах под управлением Linux. Использую Docker и nginx, слежу за работой серверов, делаю резервные копии и запускаю выкладку скриптами.</p>
+            <p lang="en">Several Linux VPS instances in different countries. I use Docker and nginx, monitor the servers, make backups and deploy with scripts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="video" aria-labelledby="video-title">
+        <h3 id="video-title"><span lang="ru">Видео</span><span lang="en">Video</span></h3>
+        <div class="entries">
+          <article>
+            <h4><span lang="ru">Промо-ролики</span><span lang="en">Promotional videos</span></h4>
+            <p lang="ru">Вертикальное видео с частотой 60 кадров/с. Код на JavaScript рисует каждый кадр на canvas, монтаж синхронизирован с музыкой.</p>
+            <p lang="en">Vertical videos at 60 fps. JavaScript draws each frame on a canvas, and the edits are timed to the music.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section id="stack" class="row">
+      <h2><span lang="ru">Стек</span><span lang="en">Stack</span></h2>
+      <dl>
+        <dt><span lang="ru">Клиенты</span><span lang="en">Clients</span></dt>
+        <dd>Kotlin, Compose, Media3, Flutter, Dart, Vue 3, Capacitor</dd>
+        <dt><span lang="ru">Сервисы</span><span lang="en">Services</span></dt>
+        <dd>NestJS, PostgreSQL, Python, FastAPI, Go</dd>
+        <dt><span lang="ru">Игры и моды</span><span lang="en">Games and mods</span></dt>
+        <dd>Godot 4.8, GDScript, Unreal Engine 5.9, Rust, Python, C#</dd>
+        <dt><span lang="ru">Серверы</span><span lang="en">Servers</span></dt>
+        <dd lang="ru">Linux, Docker, nginx. Несколько VPS в разных странах, резервные копии и мониторинг.</dd>
+        <dd lang="en">Linux, Docker, nginx. Multiple VPS instances in different countries, backups and monitoring.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer class="row" id="contact">
+    <h2><span lang="ru">Контакты</span><span lang="en">Contact</span></h2>
+    <div>
+      <a class="text-link" href="https://github.com/akimisaofficial-ui">GitHub · @akimisaofficial-ui
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
+      <a href="#top"><span lang="ru">Наверх ↑</span><span lang="en">Back to top ↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
