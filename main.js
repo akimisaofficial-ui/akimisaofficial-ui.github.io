@@ -12,11 +12,15 @@ zoom.onclick=()=>zoom.close();
 // движение
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,bands=all('.band');
 function phase(x,y,r,p){if(p>.998)return`M${x} ${y-r}A${r} ${r} 0 0 1 ${x} ${y+r}A${r} ${r} 0 0 1 ${x} ${y-r}Z`;const k=1-2*p;return`M${x} ${y-r}A${r} ${r} 0 0 1 ${x} ${y+r}A${Math.abs(k)*r} ${r} 0 0 ${k>0?0:1} ${x} ${y-r}Z`}
-function rise(band){const lit=band.querySelector('.lit'),[x,y,r,to]=lit.dataset.m.split(',').map(Number),t0=performance.now()+150;
- (function step(t){const k=Math.min(1,Math.max(0,(t-t0)/1700)),e=1-(1-k)**4;band.style.setProperty('--rise',(1-e)*620);lit.setAttribute('d',phase(x,y,r,.02+(to-.02)*e));if(k<1)requestAnimationFrame(step)})(performance.now())}
-if(!calm&&'IntersectionObserver'in window){root.classList.add('js');bands.forEach(b=>b.style.setProperty('--rise',620));
+function rise(band){const lit=band.querySelector('.lit'),[x,y,r,to]=lit.dataset.m.split(',').map(Number);if(to>.99)return;const t0=performance.now()+300;
+ (function step(t){const k=Math.min(1,Math.max(0,(t-t0)/1500)),e=1-(1-k)**3;lit.setAttribute('d',phase(x,y,r,.02+(to-.02)*e));if(k<1)requestAnimationFrame(step)})(performance.now())}
+if(calm||!('IntersectionObserver'in window)){document.querySelector('.stack').classList.add('see','on');bands.forEach(b=>{b.classList.add('see');all('svg',b).forEach(v=>v.pauseAnimations())})}else{root.classList.add('js');
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target.classList.add('on');rise(e.target)}}),{threshold:.18});bands.forEach(b=>io.observe(b));
- // силуэт и экран чуть смещаются при прокрутке; экран следит за мышью
- let busy=false;const move=()=>{busy=false;for(const b of bands){const r=b.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)continue;const k=(r.top+r.height/2-innerHeight/2)/innerHeight;b.querySelector('.scene').style.translate=`0 ${(k*46).toFixed(1)}px`}};
- addEventListener('scroll',()=>{if(!busy){busy=true;requestAnimationFrame(move)}},{passive:true});
+ // рисуем только то, что на экране, а во время прокрутки сцены замирают
+ const tails=(b,on)=>{const v=b.querySelector('.front');if(v)on?v.unpauseAnimations():v.pauseAnimations()},seen=new Set;
+ const vis=new IntersectionObserver(es=>es.forEach(e=>{const b=e.target,on=e.isIntersecting;b.classList.toggle('see',on);on?seen.add(b):seen.delete(b);tails(b,on)}));bands.forEach(b=>vis.observe(b));
+ // звёзды стека зажигаются по очереди
+ const st=document.querySelector('.stack');all('.map',st).forEach(m=>all('.pop',m).forEach((p,i)=>p.style.transitionDelay=i*35+'ms'));vis.observe(st);
+ new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();st.classList.add('on');setTimeout(()=>all('.pop',st).forEach(p=>p.style.transitionDelay=''),1900)}}),{threshold:.12}).observe(st);
+ let stop;addEventListener('scroll',()=>{if(!stop){root.classList.add('moving');seen.forEach(b=>tails(b,false))}clearTimeout(stop);stop=setTimeout(()=>{stop=0;root.classList.remove('moving');seen.forEach(b=>tails(b,true))},140)},{passive:true});
  if(matchMedia('(hover:hover)').matches)all('.dev').forEach(d=>{const i=d;d.onpointermove=e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;i.style.animation='none';i.style.transform=`perspective(1100px) rotateY(${x*10}deg) rotateX(${-y*8}deg)`};d.onpointerleave=()=>{i.style.animation='';i.style.transform=''}})}
