@@ -5,6 +5,9 @@ let saved;try{saved=localStorage.lang}catch{}
 const q=new URLSearchParams(location.search).get('lang');
 lang(['ru','en'].find(l=>l===q)||saved||(/^(ru|uk|be|kk)/.test(navigator.language)?'ru':'en'));
 all('[data-l]').forEach(b=>b.onclick=()=>lang(b.dataset.l,true));
+// шапка: луна в логотипе растёт, пока листаете страницу
+const logo=document.getElementById('logo');let was=-1;function bar(){const k=Math.min(1,scrollY/Math.max(1,root.scrollHeight-innerHeight)),p=Math.round((.3+k*.7)*50)/50;root.classList.toggle('moved',scrollY>30);if(p!==was){was=p;logo.setAttribute('d',phase(16,16,13,p))}}
+addEventListener('scroll',bar,{passive:true});addEventListener('load',bar);bar();
 // экран приложения крупно
 const zoom=document.getElementById('zoom');
 all('[data-zoom]').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');zoom.querySelector('img').src=i.src;zoom.querySelector('img').alt=i.alt;zoom.showModal()});
@@ -22,5 +25,6 @@ if(calm||!('IntersectionObserver'in window)){document.querySelector('.stack').cl
  // звёзды стека зажигаются по очереди
  const st=document.querySelector('.stack');all('.map',st).forEach(m=>all('.pop',m).forEach((p,i)=>p.style.transitionDelay=i*35+'ms'));vis.observe(st);
  new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();st.classList.add('on');setTimeout(()=>all('.pop',st).forEach(p=>p.style.transitionDelay=''),1900)}}),{threshold:.12}).observe(st);
+ const town=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const h=e.target;town.unobserve(h);h.classList.add('lit');setTimeout(()=>h.classList.add('done'),1700)}}),{threshold:.2});all('.house').forEach(h=>town.observe(h));
  let stop;addEventListener('scroll',()=>{if(!stop){root.classList.add('moving');seen.forEach(b=>tails(b,false))}clearTimeout(stop);stop=setTimeout(()=>{stop=0;root.classList.remove('moving');seen.forEach(b=>tails(b,true))},140)},{passive:true});
  if(matchMedia('(hover:hover)').matches)all('.dev').forEach(d=>{const i=d;d.onpointermove=e=>{const r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;i.style.animation='none';i.style.transform=`perspective(1100px) rotateY(${x*10}deg) rotateX(${-y*8}deg)`};d.onpointerleave=()=>{i.style.animation='';i.style.transform=''}})}
