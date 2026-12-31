@@ -20,3 +20,4 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;margin-top:16px;alig
 .rest{margin-top:28px}.rest li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr) minmax(0,3.4fr) 132px;gap:18px;align-items:center;padding:14px 12px;border-radius:16px}.rest li:nth-child(odd){background:var(--tint)}.rest h3{font-size:17px;line-height:1.3}.rest p,.rest small{color:var(--mut);font-size:15.5px;line-height:1.4}
 footer{padding:56px 0 40px;color:var(--mut);font-size:15px}
 @media(max-width:800px){.pair,.cards{grid-template-columns:1fr}.rest li{grid-template-columns:1fr auto;gap:4px 14px;padding:15px 14px}.rest h3{grid-area:1/1}.rest .st{grid-area:1/2;font-size:14px}.rest p,.rest small{grid-column:1/-1}.card{min-height:212px}.card h3{font-size:24px}.panel{padding:20px 16px}dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:8px}}
+@media(min-width:801px){.card:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:1fr 46%}}
